@@ -1,0 +1,35 @@
+<?php
+
+// Copy into your application config (Mezzio: config/autoload/payment.local.php;
+// Laminas MVC: config/autoload/payment.local.php or application.config.php) and fill in.
+// Keep the filled copy out of version control.
+return [
+    'Payment' => [
+        // Gateway used by Subscriptions and GatewayInterface: 'PayPal\PayPalVault',
+        // 'AuthorizeNet\CIM', 'eWay\Token' or a class implementing GatewayInterface
+        'gateway' => 'AuthorizeNet\CIM',
+        'currency' => 'USD',
+        'siteName' => 'Example',
+        // payment log; null turns it off
+        'logFile' => __DIR__ . '/../../data/log/payment.log',
+
+        'PayPal' => [
+            'clientId' => '',
+            'clientSecret' => '',
+            'mode' => 'sandbox', // or 'live'
+            'receiverEmail' => '', // refuse IPNs for other PayPal accounts
+            'logFile' => null,
+        ],
+        'AuthorizeNet' => [
+            'apiLoginId' => '',
+            'transactionKey' => '',
+            'sandbox' => true,
+            'logFile' => null,
+        ],
+        'eWay' => [
+            'apiKey' => '',
+            'apiPassword' => '',
+            'sandbox' => true,
+        ],
+    ],
+];

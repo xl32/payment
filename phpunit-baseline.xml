@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<files version="1">
+ <file path="vendor/paypal/rest-api-sdk-php/lib/PayPal/Transport/PayPalRestCall.php">
+  <line number="53" hash="936cfd1ac7848787a10b485f6cc48b72fd9be07e">
+   <issue><![CDATA[PayPal\Transport\PayPalRestCall::execute(): Optional parameter $handlers declared before required parameter $method is implicitly treated as a required parameter]]></issue>
+  </line>
+ </file>
+</files>
